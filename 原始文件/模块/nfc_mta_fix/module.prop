@@ -1,0 +1,6 @@
+id=nfc_mta_fix
+name=Mi NFC MTA Fix
+version=v1.0
+versionCode=1
+author=doubao
+description=Add default impl for IMiNfcAdapter.startMtaIntent/cancelMtaIntent to stop AbstractMethodError in ported NfcService

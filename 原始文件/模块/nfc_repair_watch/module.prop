@@ -1,0 +1,6 @@
+id=nfc_repair_watch
+name=NFC 一键修复标志清理
+version=v1.0
+versionCode=1
+author=Dohn
+description=清理 nfc.fw.dnld_force 残留标志，使移植 ROM 的 NFC 一键修复能返回真实结果
